@@ -178,8 +178,8 @@ def procesar_archivo_gltf(ruta_gltf):
         # Asignar normalTexture al material con escala aumentada
         material_iter['normalTexture'] = {'index': indice_tex_normal, 'scale': 2.0}
 
-        # Forzar rugosidad en 0.0 para maximizar la respuesta especular del relieve
-        material_iter['pbrMetallicRoughness']['roughnessFactor'] = 0.0
+        # Rugosidad
+        material_iter['pbrMetallicRoughness']['roughnessFactor'] = 1.0
 
         gltf_modificado = True
 
